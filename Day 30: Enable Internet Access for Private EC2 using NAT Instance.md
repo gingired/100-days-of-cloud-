@@ -1,4 +1,4 @@
-```markdown
+
 # Day 30: Enable Internet Access for Private EC2 using NAT Instance
 
 ## Overview
@@ -44,8 +44,7 @@ In this lab, I configured and deployed a custom **NAT Instance** (`xgingi-nat-in
   sudo yum install iptables-services -y
   sudo systemctl enable iptables
   sudo systemctl start iptables
-
-```
+  ```
 
 * Enabled IP forwarding in the kernel configuration:
 ```bash
